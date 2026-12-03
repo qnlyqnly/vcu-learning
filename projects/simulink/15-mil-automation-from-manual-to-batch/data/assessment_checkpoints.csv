@@ -1,0 +1,5 @@
+AssessmentID,ScenarioID,CheckTime_s,ExpectedOutput,Description
+A01,S01,1,1,Normal condition allows output
+A02,S02,3,0,Fault injection blocks output
+A03,S03,5,1,Fault cleared and enable request remains active
+A04,S04,7,0,Fault appears again and blocks output

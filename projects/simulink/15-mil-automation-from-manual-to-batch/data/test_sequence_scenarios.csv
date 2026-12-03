@@ -1,0 +1,5 @@
+ScenarioID,ScenarioName,StartTime_s,EndTime_s,FaultFlag,EnableRequest,ExpectedOutput
+S01,Normal,0,2,0,1,1
+S02,FaultInjection,2,4,1,1,0
+S03,FaultRecovery,4,6,0,1,1
+S04,FaultAgain,6,8,1,1,0
