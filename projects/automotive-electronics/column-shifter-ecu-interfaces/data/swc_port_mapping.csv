@@ -1,0 +1,5 @@
+swc,port,direction,interface,interface_kind,data_element,description
+ShifterComAdapterSWC,P_GearReq,Provided,If_GearReq,SenderReceiver,GearReq,"适配组件向控制组件提供已解析的挡位请求"
+GearControlSWC,R_GearReq,Required,If_GearReq,SenderReceiver,GearReq,"换挡控制组件接收挡位请求"
+GearControlSWC,P_GearStatus,Provided,If_GearStatus,SenderReceiver,GearStatus,"换挡控制组件向显示组件提供状态数据"
+ClusterDisplaySWC,R_GearStatus,Required,If_GearStatus,SenderReceiver,GearStatus,"仪表显示组件接收挡位状态"

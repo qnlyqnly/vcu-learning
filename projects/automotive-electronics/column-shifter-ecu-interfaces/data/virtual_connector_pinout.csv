@@ -1,0 +1,7 @@
+pin,signal,direction,interface_type,description,scope
+1,VBAT_KL30,Input,Power,"常电供电示例；实际电压和保险要求以供应商针脚定义为准",虚构教学示例_禁止接线
+2,IGN_KL15,Input,Power_or_Discrete,"点火状态相关输入示例；具体是供电还是逻辑输入必须查产品定义",虚构教学示例_禁止接线
+3,GND_KL31,Reference,Ground,"电源回路参考地示例",虚构教学示例_禁止接线
+4,CAN_H,Bidirectional,HS_CAN,"CAN 高线示例",虚构教学示例_禁止接线
+5,CAN_L,Bidirectional,HS_CAN,"CAN 低线示例",虚构教学示例_禁止接线
+6,SHIELD,Shield,Shield,"仅当产品设计提供屏蔽端时按图纸处理",虚构教学示例_禁止接线

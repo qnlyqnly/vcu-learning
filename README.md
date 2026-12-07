@@ -48,6 +48,8 @@
 
 ## 按技术方向浏览
 
+- [汽车电子入门 / ECU 接口](projects/automotive-electronics/)：从电子怀挡案例认识 ECU 接插件、电源/输入输出接口、CAN/LIN、CANoe 与 AUTOSAR 软件接口。
+
 - [CAN 与 DBC](projects/can-dbc/)：第01—03期的通信基础与信号整理练习。
 - [Simulink](projects/simulink/)：第04期起的建模、端口连接与结构检查练习，以及第12期消抖与滤波、第13期RS触发器与ECU信号整理练习，以及[第15期MIL自动化测试](projects/simulink/15-mil-automation-from-manual-to-batch/)。
 

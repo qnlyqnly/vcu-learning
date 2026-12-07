@@ -21,6 +21,11 @@
 - [15 · 从手动到自动：Simulink MIL自动化测试](simulink/15-mil-automation-from-manual-to-batch/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/171768598) · 静态审核完成；MATLAB参考检查与Simulink MIL均待本机验证。
 
 
+## 汽车电子入门系列
+
+- [汽车电子入门专题目录](automotive-electronics/)
+- [从怀挡认识 ECU 接口与 CAN 通信](automotive-electronics/column-shifter-ecu-interfaces/)：虚构针脚表、教学 DBC、CAN 帧离线解码、AUTOSAR PPort/RPort 映射与 Vector 工具学习清单。CSDN 正式链接：待补充。
+
 ## 分类入口
 
 - [CAN与DBC](can-dbc/)

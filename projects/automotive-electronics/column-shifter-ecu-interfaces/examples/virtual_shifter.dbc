@@ -1,0 +1,52 @@
+VERSION "Virtual Shifter Interface Practice"
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_: ShifterECU VCU
+
+BO_ 801 GearRequest: 8 ShifterECU
+ SG_ GearReq : 0|3@1+ (1,0) [0|7] "" VCU
+ SG_ GearValid : 3|1@1+ (1,0) [0|1] "" VCU
+ SG_ FaultFlag : 4|1@1+ (1,0) [0|1] "" VCU
+
+CM_ BO_ 801 "Fictional teaching message only. CAN ID 0x321 is not a real vehicle definition.";
+CM_ SG_ 801 GearReq "Fictional gear request: 0 Invalid, 1 P, 2 R, 3 N, 4 D, 5-7 Reserved.";
+CM_ SG_ 801 GearValid "Fictional signal validity flag: 0 Invalid, 1 Valid.";
+CM_ SG_ 801 FaultFlag "Fictional fault flag: 0 NoFault, 1 Fault.";
+
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 65535;
+BA_ "GenMsgCycleTime" BO_ 801 20;
+
+VAL_ 801 GearReq 0 "Invalid" 1 "P" 2 "R" 3 "N" 4 "D" 5 "Reserved" 6 "Reserved" 7 "Reserved";
+VAL_ 801 GearValid 0 "Invalid" 1 "Valid";
+VAL_ 801 FaultFlag 0 "NoFault" 1 "Fault";

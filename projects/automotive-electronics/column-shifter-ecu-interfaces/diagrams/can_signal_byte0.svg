@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<rect width="1200" height="430" fill="#fbfcfe"/>
+<text x="60" y="62" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#183153">虚构教学 DBC：Byte 0 位布局</text>
+<text x="60" y="100" font-family="Arial,sans-serif" font-size="17" fill="#52657a">示例 CAN ID：0x321（虚构） · Intel / Little Endian · 仅用于离线练习</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g fill="#dce9fa" stroke="#426b9b" stroke-width="2"><rect x="60" y="160" width="135" height="105"/><rect x="195" y="160" width="135" height="105"/><rect x="330" y="160" width="135" height="105"/></g>
+<rect x="465" y="160" width="135" height="105" fill="#dff1e8" stroke="#43876a" stroke-width="2"/>
+<rect x="600" y="160" width="135" height="105" fill="#fce9df" stroke="#b66c4a" stroke-width="2"/>
+<g fill="#eceff4" stroke="#9aa8b8" stroke-width="2"><rect x="735" y="160" width="135" height="105"/><rect x="870" y="160" width="135" height="105"/><rect x="1005" y="160" width="135" height="105"/></g>
+<g fill="#183153" font-size="18" font-weight="700"><text x="127" y="195">bit 0</text><text x="262" y="195">bit 1</text><text x="397" y="195">bit 2</text><text x="532" y="195">bit 3</text><text x="667" y="195">bit 4</text><text x="802" y="195">bit 5</text><text x="937" y="195">bit 6</text><text x="1072" y="195">bit 7</text></g>
+<g font-size="16" fill="#26384d"><text x="262" y="235">GearReq</text><text x="532" y="235">GearValid</text><text x="667" y="235">FaultFlag</text><text x="937" y="235">Reserved</text></g>
+</g>
+<g font-family="Arial,sans-serif" font-size="18" fill="#26384d"><text x="60" y="325">GearReq：bit 0–2，0=Invalid，1=P，2=R，3=N，4=D，5–7=Reserved</text><text x="60" y="360">GearValid：bit 3，0=Invalid，1=Valid</text><text x="600" y="360">FaultFlag：bit 4，0=NoFault，1=Fault</text></g>
+<text x="60" y="405" font-family="Arial,sans-serif" font-size="14" fill="#8a3b2f">注意：该位布局、ID、编码和周期均为虚构教学数据，不得用于真实车辆。</text>
+</svg>
