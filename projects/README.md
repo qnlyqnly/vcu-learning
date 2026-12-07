@@ -29,11 +29,14 @@
 
 ## 分类入口
 
-- [CAN与DBC](can-dbc/)
-- [Simulink](simulink/)
-- [CAN工具](can-tools/)：终端电阻、示波器、ZCANPRO与MeCa。
-- [AUTOSAR / DaVinci](autosar/)：第07期组件连接与第09期ARXML导入、Composition模型生成练习。
+| 技术方向 | 已发布期数与项目 | 练习内容 |
+| --- | --- | --- |
+| [汽车电子入门 / ECU 接口](automotive-electronics/) | [第16期：怀挡与 ECU 接口](automotive-electronics/column-shifter-ecu-interfaces/) | ECU 接插件、电源与输入输出接口、CAN/LIN、CANoe、AUTOSAR 软件接口。 |
+| [CAN 与 DBC](can-dbc/) | [第01期：Excel → DBC](01-excel-to-dbc/)；[第02期：CAN 报文与 DBC](02-can-dbc-basics/)；[第03期：信号边界与高低字节](can-dbc/signal-boundaries/) | 通信矩阵、报文与信号定义、位运算和字节解析。 |
+| [Simulink](simulink/) | [第04期：批量连接 Outport](simulink/batch-outports/)；[第05期：CAN Pack/Unpack 与信号路由](simulink/05-can-pack-unpack-routing/)；[第08期：CAN 通道批量修改](simulink/08-can-channel-batch-edit/)；[第12期：消抖与滤波](simulink/12-debounce-and-filtering/)；[第13期：RS 触发器与 ECU 信号整理](simulink/13-rs-flipflop-and-ecu-signal-organization/)；[第15期：MIL 自动化测试](simulink/15-mil-automation-from-manual-to-batch/) | 批量建模、CAN 收发与路由、通道修改、信号处理、状态保持和测试自动化。 |
+| [CAN 工具](can-tools/) | [第06期：CAN 总线与常用工具](can-tools/06-can-bus-tools-practice/) | 终端电阻、示波器、ZCANPRO 报文采集和 MeCa 变量观察。 |
+| [AUTOSAR / DaVinci](autosar/) | [第07期：SWC 组件与端口连接](autosar/07-davinci-toolchain/)；[第09期：ARXML 导入与 Composition 模型](autosar/09-arxml-to-simulink-composition/) | SWC、Interface、PPort/RPort、数据访问、类型映射和模型生成。 |
+| [车辆动力学 / 功率扭矩计算](vehicle-dynamics/) | [第10期：动力系统公式与 MATLAB 练习](vehicle-dynamics/10-vcu-powertrain-formulas/) | 电池功率、扭矩与转速、轮端驱动力、坡度和整车加速度。 |
+| [VCU 控制策略](vehicle-control/) | [第11期：高压上电与预充](vehicle-control/11-vcu-hv-precharge/) | 高压上电、预充状态机、接触器命令与反馈、故障测试。 |
 
-
-- [车辆动力学 / 功率扭矩](vehicle-dynamics/)：第10期基础计算和MATLAB独立练习。
-- [VCU控制策略](vehicle-control/)：第11期起的高压上电、接触器反馈、离线仿真与故障测试。
+各项目的实际验证状态见对应项目 README 和验证记录。

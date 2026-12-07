@@ -51,18 +51,17 @@
 
 ## 按技术方向浏览
 
-- [汽车电子入门 / ECU 接口](projects/automotive-electronics/)：从电子怀挡案例认识 ECU 接插件、电源/输入输出接口、CAN/LIN、CANoe 与 AUTOSAR 软件接口。
+| 技术方向 | 已发布期数与项目 | 练习内容 |
+| --- | --- | --- |
+| [汽车电子入门 / ECU 接口](projects/automotive-electronics/) | [第16期：怀挡与 ECU 接口](projects/automotive-electronics/column-shifter-ecu-interfaces/) | ECU 接插件、电源与输入输出接口、CAN/LIN、CANoe、AUTOSAR 软件接口。 |
+| [CAN 与 DBC](projects/can-dbc/) | [第01期：Excel → DBC](projects/01-excel-to-dbc/)；[第02期：CAN 报文与 DBC](projects/02-can-dbc-basics/)；[第03期：信号边界与高低字节](projects/can-dbc/signal-boundaries/) | 通信矩阵、报文与信号定义、位运算和字节解析。 |
+| [Simulink](projects/simulink/) | [第04期：批量连接 Outport](projects/simulink/batch-outports/)；[第05期：CAN Pack/Unpack 与信号路由](projects/simulink/05-can-pack-unpack-routing/)；[第08期：CAN 通道批量修改](projects/simulink/08-can-channel-batch-edit/)；[第12期：消抖与滤波](projects/simulink/12-debounce-and-filtering/)；[第13期：RS 触发器与 ECU 信号整理](projects/simulink/13-rs-flipflop-and-ecu-signal-organization/)；[第15期：MIL 自动化测试](projects/simulink/15-mil-automation-from-manual-to-batch/) | 批量建模、CAN 收发与路由、通道修改、信号处理、状态保持和测试自动化。 |
+| [CAN 工具](projects/can-tools/) | [第06期：CAN 总线与常用工具](projects/can-tools/06-can-bus-tools-practice/) | 终端电阻、示波器、ZCANPRO 报文采集和 MeCa 变量观察。 |
+| [AUTOSAR / DaVinci](projects/autosar/) | [第07期：SWC 组件与端口连接](projects/autosar/07-davinci-toolchain/)；[第09期：ARXML 导入与 Composition 模型](projects/autosar/09-arxml-to-simulink-composition/) | SWC、Interface、PPort/RPort、数据访问、类型映射和模型生成。 |
+| [车辆动力学 / 功率扭矩计算](projects/vehicle-dynamics/) | [第10期：动力系统公式与 MATLAB 练习](projects/vehicle-dynamics/10-vcu-powertrain-formulas/) | 电池功率、扭矩与转速、轮端驱动力、坡度和整车加速度。 |
+| [VCU 控制策略](projects/vehicle-control/) | [第11期：高压上电与预充](projects/vehicle-control/11-vcu-hv-precharge/) | 高压上电、预充状态机、接触器命令与反馈、故障测试。 |
 
-- [CAN 与 DBC](projects/can-dbc/)：第01—03期的通信基础与信号整理练习。
-- [Simulink](projects/simulink/)：第04期起的建模、端口连接与结构检查练习，以及第12期消抖与滤波、第13期RS触发器与ECU信号整理练习，以及[第15期MIL自动化测试](projects/simulink/15-mil-automation-from-manual-to-batch/)。
-
-- [CAN 工具](projects/can-tools/)：第06期起的终端电阻、示波器、报文采集与变量观察练习。
-
-- [AUTOSAR / DaVinci](projects/autosar/)：第07期的组件连接与第09期的ARXML导入、Composition模型生成练习。
-
-- [车辆动力学 / 功率扭矩计算](projects/vehicle-dynamics/)：第10期的原创MATLAB计算、曲线与练习。
-
-- [VCU控制策略](projects/vehicle-control/)：第11期的高压上电、预充状态机、反馈与故障测试练习。
+各项目的实际验证状态见上方总目录与项目验证记录。
 
 ## 后续计划（不代表已经完成）
 
