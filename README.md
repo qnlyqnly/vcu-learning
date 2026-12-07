@@ -26,6 +26,14 @@
 | **15** | 从手动到自动：Simulink MIL 自动化测试实战 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/171768598) | [MIL自动化测试练习](projects/simulink/15-mil-automation-from-manual-to-batch/) | 静态审核完成；MATLAB参考检查与Simulink MIL均待本机验证 |
 
 
+## 汽车电子入门系列 · 独立专题
+
+| 专题 | 主题 | CSDN 文章 | GitHub 练习 | 验证状态 |
+| --- | --- | --- | --- | --- |
+| **怀挡 / ECU 接口** | 从怀挡认识 ECU 硬件接口、CAN 通信与 AUTOSAR 软件接口（结合 Vector） | 待补充 | [针脚表、DBC、离线解码与 Port 映射](projects/automotive-electronics/column-shifter-ecu-interfaces/) | Python 一致性检查通过，7条虚构帧解码核对通过；CANoe / DaVinci / 实车未实测 |
+
+[浏览汽车电子入门系列](projects/automotive-electronics/)
+
 ## 新手推荐顺序
 
 1. **第01期：把表变成文件。** 学会填写通信矩阵，观察脚本如何生成 DBC。
