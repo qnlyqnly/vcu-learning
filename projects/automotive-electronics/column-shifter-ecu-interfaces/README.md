@@ -1,8 +1,8 @@
-# 汽车电子入门系列：从怀挡认识 ECU 接口与 CAN 通信
+# 第16期 · 汽车电子入门系列：从怀挡认识 ECU 接口与 CAN 通信
 
 > CSDN 配套项目。CSDN 正文负责概念讲解；本目录提供可独立检查的虚构接口表、示例 DBC、CAN 数据帧和 AUTOSAR Port 映射练习。
 >
-> **CSDN 正式文章链接：待补充。** 收到作者提供的真实链接后再更新，不猜测或编造 URL。
+> **CSDN 正式文章：[阅读第16期文章](https://blog.csdn.net/qian123456wang/article/details/171851433?spm=1001.2014.3001.5501)。**
 
 对应文章：《汽车电子基础：从怀挡认识 ECU 硬件接口、CAN 通信与 AUTOSAR 软件接口（结合 Vector）》。
 

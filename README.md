@@ -6,7 +6,7 @@
 
 ## 按期数浏览 · 总目录
 
-按 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 阅读。每期的文章、练习和验证状态集中列在下面。
+按 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 阅读。每期的文章、练习和验证状态集中列在下面。
 
 | 期数 | 主题 | CSDN 文章 | GitHub 练习 | 验证状态 |
 | --- | --- | --- | --- | --- |
@@ -24,15 +24,8 @@
 | **12** | 汽车电子：Simulink 消抖与滤波对比实战 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/171094467?spm=1001.2014.3001.5501) | [MATLAB实验、测试与配图](projects/simulink/12-debounce-and-filtering/) | Python参考检查通过；MATLAB/Simulink/Stateflow待实测 |
 | **13** | Simulink 模型开发：RS触发器与多ECU CAN信号转发 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/171372527) | [RS参考、ECU信号整理与八张配图](projects/simulink/13-rs-flipflop-and-ecu-signal-organization/) | Python独立参考与CSV检查通过；MATLAB/Simulink未实测 |
 | **15** | 从手动到自动：Simulink MIL 自动化测试实战 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/171768598) | [MIL自动化测试练习](projects/simulink/15-mil-automation-from-manual-to-batch/) | 静态审核完成；MATLAB参考检查与Simulink MIL均待本机验证 |
+| **16** | 汽车电子基础：从怀挡认识 ECU 硬件接口、CAN 通信与 AUTOSAR 软件接口（结合 Vector） | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/171851433?spm=1001.2014.3001.5501) | [针脚表、DBC、离线解码与 Port 映射](projects/automotive-electronics/column-shifter-ecu-interfaces/) | Python 一致性检查通过，7条虚构帧解码核对通过；CANoe / DaVinci / 实车未实测 |
 
-
-## 汽车电子入门系列 · 独立专题
-
-| 专题 | 主题 | CSDN 文章 | GitHub 练习 | 验证状态 |
-| --- | --- | --- | --- | --- |
-| **怀挡 / ECU 接口** | 从怀挡认识 ECU 硬件接口、CAN 通信与 AUTOSAR 软件接口（结合 Vector） | 待补充 | [针脚表、DBC、离线解码与 Port 映射](projects/automotive-electronics/column-shifter-ecu-interfaces/) | Python 一致性检查通过，7条虚构帧解码核对通过；CANoe / DaVinci / 实车未实测 |
-
-[浏览汽车电子入门系列](projects/automotive-electronics/)
 
 ## 新手推荐顺序
 
@@ -53,6 +46,8 @@
 13. **第13期：理解RS状态保持并整理多ECU信号。** 对照八张原创教学示意图，完成基础MATLAB参考与模型内信号分类练习；真实CAN报文转发不在本期范围。
 
 14. **第15期：从手动运行走向脚本批量测试。** 先检查参考逻辑与CSV，再在本机手动运行模型 / Harness，随后使用MATLAB脚本读取AssessmentSet并导出Excel；重复运行不等于不同工况覆盖。MATLAB / Simulink均待本机验证。
+
+15. **第16期：从怀挡认识 ECU 接口。** 对照虚构针脚表、DBC 和7条教学帧，理解硬件接口、CAN 解码与 AUTOSAR PPort/RPort 的关系；Python 离线检查通过，CANoe / DaVinci / 实车未实测。
 
 ## 按技术方向浏览
 

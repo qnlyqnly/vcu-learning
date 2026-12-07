@@ -4,7 +4,7 @@
 
 ## 专题项目
 
-- [从怀挡认识 ECU 接口与 CAN 通信](column-shifter-ecu-interfaces/)：虚构针脚表、教学 DBC、CAN 帧离线解码、AUTOSAR PPort/RPort 映射，以及 CANoe / DaVinci 工具学习清单。CSDN 正式文章链接待补充。
+- [第16期：从怀挡认识 ECU 接口与 CAN 通信](column-shifter-ecu-interfaces/)：虚构针脚表、教学 DBC、CAN 帧离线解码、AUTOSAR PPort/RPort 映射，以及 CANoe / DaVinci 工具学习清单。[CSDN 正式文章](https://blog.csdn.net/qian123456wang/article/details/171851433?spm=1001.2014.3001.5501)。
 
 ## 学习边界
 

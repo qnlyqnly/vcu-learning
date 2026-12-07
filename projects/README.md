@@ -4,7 +4,7 @@
 
 后续新项目会逐个增加，不提前创建空目录。
 
-## 按期数阅读：01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15
+## 按期数阅读：01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16
 
 - [02 · CAN报文与DBC](02-can-dbc-basics/)
 - [03 · 信号边界与高低字节](can-dbc/signal-boundaries/)
@@ -19,12 +19,13 @@
 - [12 · 汽车电子：Simulink 消抖与滤波对比实战](simulink/12-debounce-and-filtering/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/171094467?spm=1001.2014.3001.5501) · Python参考检查通过；MATLAB/Simulink/Stateflow待实测。
 - [13 · RS触发器与多ECU CAN信号转发](simulink/13-rs-flipflop-and-ecu-signal-organization/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/171372527)（模型内信号整理；MATLAB/Simulink未实测）
 - [15 · 从手动到自动：Simulink MIL自动化测试](simulink/15-mil-automation-from-manual-to-batch/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/171768598) · 静态审核完成；MATLAB参考检查与Simulink MIL均待本机验证。
+- [16 · 汽车电子基础：从怀挡认识 ECU 硬件接口、CAN 通信与 AUTOSAR 软件接口（结合 Vector）](automotive-electronics/column-shifter-ecu-interfaces/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/171851433?spm=1001.2014.3001.5501) · Python 一致性检查通过，7条虚构帧解码核对通过；CANoe / DaVinci / 实车未实测。
 
 
 ## 汽车电子入门系列
 
 - [汽车电子入门专题目录](automotive-electronics/)
-- [从怀挡认识 ECU 接口与 CAN 通信](automotive-electronics/column-shifter-ecu-interfaces/)：虚构针脚表、教学 DBC、CAN 帧离线解码、AUTOSAR PPort/RPort 映射与 Vector 工具学习清单。CSDN 正式链接：待补充。
+- [第16期：从怀挡认识 ECU 接口与 CAN 通信](automotive-electronics/column-shifter-ecu-interfaces/)：虚构针脚表、教学 DBC、CAN 帧离线解码、AUTOSAR PPort/RPort 映射与 Vector 工具学习清单。[CSDN 正式文章](https://blog.csdn.net/qian123456wang/article/details/171851433?spm=1001.2014.3001.5501)。
 
 ## 分类入口
 
