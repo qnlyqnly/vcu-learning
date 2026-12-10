@@ -4,7 +4,7 @@
 
 后续新项目会逐个增加，不提前创建空目录。
 
-## 按期数阅读：01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16
+## 按期数阅读：01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17
 
 - [02 · CAN报文与DBC](02-can-dbc-basics/)
 - [03 · 信号边界与高低字节](can-dbc/signal-boundaries/)
@@ -20,18 +20,20 @@
 - [13 · RS触发器与多ECU CAN信号转发](simulink/13-rs-flipflop-and-ecu-signal-organization/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/171372527)（模型内信号整理；MATLAB/Simulink未实测）
 - [15 · 从手动到自动：Simulink MIL自动化测试](simulink/15-mil-automation-from-manual-to-batch/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/171768598) · 静态审核完成；MATLAB参考检查与Simulink MIL均待本机验证。
 - [16 · 汽车电子基础：从怀挡认识 ECU 硬件接口、CAN 通信与 AUTOSAR 软件接口（结合 Vector）](automotive-electronics/column-shifter-ecu-interfaces/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/171851433?spm=1001.2014.3001.5501) · Python 一致性检查通过，7条虚构帧解码核对通过；CANoe / DaVinci / 实车未实测。
+- [17 · 汽车 ECU 标定：在线参数与二维 Map 的区别](automotive-electronics/17-ecu-calibration-online-map/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172119907) · Excel 公式、样式与视觉检查通过；MATLAB、标定软件、ECU与实车未验证。
 
 
 ## 汽车电子入门系列
 
 - [汽车电子入门专题目录](automotive-electronics/)
 - [第16期：从怀挡认识 ECU 接口与 CAN 通信](automotive-electronics/column-shifter-ecu-interfaces/)：虚构针脚表、教学 DBC、CAN 帧离线解码、AUTOSAR PPort/RPort 映射与 Vector 工具学习清单。[CSDN 正式文章](https://blog.csdn.net/qian123456wang/article/details/171851433?spm=1001.2014.3001.5501)。
+- [第17期：在线标定参数与二维 Map 的区别](automotive-electronics/17-ecu-calibration-online-map/)：虚构 Excel 标定表、CSV 数据、MATLAB 完整性检查和操作清单。[CSDN 正式文章](https://blog.csdn.net/qian123456wang/article/details/172119907)。
 
 ## 分类入口
 
 | 技术方向 | 已发布期数与项目 | 练习内容 |
 | --- | --- | --- |
-| [汽车电子入门 / ECU 接口](automotive-electronics/) | [第16期：怀挡与 ECU 接口](automotive-electronics/column-shifter-ecu-interfaces/) | ECU 接插件、电源与输入输出接口、CAN/LIN、CANoe、AUTOSAR 软件接口。 |
+| [汽车电子入门 / ECU 接口](automotive-electronics/) | [第16期：怀挡与 ECU 接口](automotive-electronics/column-shifter-ecu-interfaces/)；[第17期：在线参数与二维 Map](automotive-electronics/17-ecu-calibration-online-map/) | ECU 接插件、电源与输入输出接口、CAN/LIN、CANoe、AUTOSAR 软件接口、在线单值参数与二维 Map 结构认知。 |
 | [CAN 与 DBC](can-dbc/) | [第01期：Excel → DBC](01-excel-to-dbc/)；[第02期：CAN 报文与 DBC](02-can-dbc-basics/)；[第03期：信号边界与高低字节](can-dbc/signal-boundaries/) | 通信矩阵、报文与信号定义、位运算和字节解析。 |
 | [Simulink](simulink/) | [第04期：批量连接 Outport](simulink/batch-outports/)；[第05期：CAN Pack/Unpack 与信号路由](simulink/05-can-pack-unpack-routing/)；[第08期：CAN 通道批量修改](simulink/08-can-channel-batch-edit/)；[第12期：消抖与滤波](simulink/12-debounce-and-filtering/)；[第13期：RS 触发器与 ECU 信号整理](simulink/13-rs-flipflop-and-ecu-signal-organization/)；[第15期：MIL 自动化测试](simulink/15-mil-automation-from-manual-to-batch/) | 批量建模、CAN 收发与路由、通道修改、信号处理、状态保持和测试自动化。 |
 | [CAN 工具](can-tools/) | [第06期：CAN 总线与常用工具](can-tools/06-can-bus-tools-practice/) | 终端电阻、示波器、ZCANPRO 报文采集和 MeCa 变量观察。 |
