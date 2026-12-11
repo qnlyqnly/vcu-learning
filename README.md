@@ -6,7 +6,7 @@
 
 ## 按期数浏览 · 总目录
 
-按 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 阅读。每期的文章、练习和验证状态集中列在下面。
+按 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 阅读。每期的文章、练习和验证状态集中列在下面。
 
 | 期数 | 主题 | CSDN 文章 | GitHub 练习 | 验证状态 |
 | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | **15** | 从手动到自动：Simulink MIL 自动化测试实战 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/171768598) | [MIL自动化测试练习](projects/simulink/15-mil-automation-from-manual-to-batch/) | 静态审核完成；MATLAB参考检查与Simulink MIL均待本机验证 |
 | **16** | 汽车电子基础：从怀挡认识 ECU 硬件接口、CAN 通信与 AUTOSAR 软件接口（结合 Vector） | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/171851433?spm=1001.2014.3001.5501) | [针脚表、DBC、离线解码与 Port 映射](projects/automotive-electronics/column-shifter-ecu-interfaces/) | Python 一致性检查通过，7条虚构帧解码核对通过；CANoe / DaVinci / 实车未实测 |
 | **17** | 汽车 ECU 标定：在线参数与二维 Map 的区别 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172119907) | [虚构标定工作簿与 MATLAB 检查](projects/automotive-electronics/17-ecu-calibration-online-map/) | Excel 公式、样式与视觉检查通过；MATLAB、标定软件、ECU与实车未验证 |
+| **18** | 整车信号如何进入和离开 VCU：DI、AI、CAN、DO 与 PWM | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172257209) | [虚构信号清单、方向规则与 MATLAB 检查](projects/automotive-electronics/18-vcu-signal-input-output/) | CSV 静态一致性与 SVG 结构检查通过；MATLAB、硬件、CAN总线和实车未验证 |
 
 
 ## 新手推荐顺序
@@ -52,11 +53,13 @@
 
 16. **第17期：分清在线参数与二维 Map。** 先在虚构工作簿中修改单值参数并观察范围提示，再识别二维 Map 的横轴、纵轴和网格；MATLAB、标定软件、ECU与实车仍待验证。
 
+17. **第18期：按方向分清 VCU 输入输出。** 先以VCU为中心判断输入或输出，再区分DI、AI、CAN_RX、DO、PWM和CAN_TX；MATLAB、真实硬件、CAN总线与实车仍待验证。
+
 ## 按技术方向浏览
 
 | 技术方向 | 已发布期数与项目 | 练习内容 |
 | --- | --- | --- |
-| [汽车电子入门 / ECU 接口](projects/automotive-electronics/) | [第16期：怀挡与 ECU 接口](projects/automotive-electronics/column-shifter-ecu-interfaces/)；[第17期：在线参数与二维 Map](projects/automotive-electronics/17-ecu-calibration-online-map/) | ECU 接插件、电源与输入输出接口、CAN/LIN、CANoe、AUTOSAR 软件接口、在线单值参数与二维 Map 结构认知。 |
+| [汽车电子入门 / ECU 接口](projects/automotive-electronics/) | [第16期：怀挡与 ECU 接口](projects/automotive-electronics/column-shifter-ecu-interfaces/)；[第17期：在线参数与二维 Map](projects/automotive-electronics/17-ecu-calibration-online-map/)；[第18期：VCU输入输出信号](projects/automotive-electronics/18-vcu-signal-input-output/) | ECU 接插件、电源与输入输出接口、CAN/LIN、CANoe、AUTOSAR 软件接口、在线单值参数与二维 Map 结构认知、VCU 输入输出方向、DI/AI/DO/PWM 与 CAN 收发分类。 |
 | [CAN 与 DBC](projects/can-dbc/) | [第01期：Excel → DBC](projects/01-excel-to-dbc/)；[第02期：CAN 报文与 DBC](projects/02-can-dbc-basics/)；[第03期：信号边界与高低字节](projects/can-dbc/signal-boundaries/) | 通信矩阵、报文与信号定义、位运算和字节解析。 |
 | [Simulink](projects/simulink/) | [第04期：批量连接 Outport](projects/simulink/batch-outports/)；[第05期：CAN Pack/Unpack 与信号路由](projects/simulink/05-can-pack-unpack-routing/)；[第08期：CAN 通道批量修改](projects/simulink/08-can-channel-batch-edit/)；[第12期：消抖与滤波](projects/simulink/12-debounce-and-filtering/)；[第13期：RS 触发器与 ECU 信号整理](projects/simulink/13-rs-flipflop-and-ecu-signal-organization/)；[第15期：MIL 自动化测试](projects/simulink/15-mil-automation-from-manual-to-batch/) | 批量建模、CAN 收发与路由、通道修改、信号处理、状态保持和测试自动化。 |
 | [CAN 工具](projects/can-tools/) | [第06期：CAN 总线与常用工具](projects/can-tools/06-can-bus-tools-practice/) | 终端电阻、示波器、ZCANPRO 报文采集和 MeCa 变量观察。 |

@@ -1,0 +1,13 @@
+index,signal_name_cn,variable_name,interface_type,direction,external_device,minimum,maximum,sample_value,unit,meaning
+1,钥匙开关状态,KeySwitchSts,DI,输入,虚构钥匙开关,0,1,1,bool,读取开关状态
+2,制动踏板开关,BrakePedalSwitch,DI,输入,虚构制动开关,0,1,0,bool,读取制动开关状态
+3,加速踏板电压,AccelPedalVoltage,AI,输入,虚构踏板传感器,0.5,4.5,1.8,V,读取连续电压
+4,冷却温度传感器电压,CoolingTempVoltage,AI,输入,虚构温度传感器,0.5,4.5,2.4,V,读取连续电压
+5,BMS允许放电功率,BmsDischargePowerLimit,CAN_RX,输入,虚构BMS,0,400,180,kW,从CAN接收功率限制
+6,电机实际扭矩,McuActualTorque,CAN_RX,输入,虚构MCU,-800,800,120,Nm,从CAN接收实际扭矩
+7,主正继电器控制,MainPositiveRelayCmd,DO,输出,虚构继电器驱动,0,1,1,bool,输出开关命令
+8,冷却风扇使能,CoolingFanEnable,DO,输出,虚构风扇继电器,0,1,1,bool,输出开关命令
+9,水泵占空比命令,PumpDutyCmd,PWM,输出,虚构电子水泵,0,100,45,%,输出占空比
+10,指示灯亮度命令,LampBrightnessCmd,PWM,输出,虚构指示灯驱动,0,100,70,%,输出占空比
+11,VCU请求扭矩,VcuRequestedTorque,CAN_TX,输出,虚构MCU,-800,800,100,Nm,通过CAN发送扭矩请求
+12,VCU运行状态,VcuOperatingState,CAN_TX,输出,虚构仪表,0,15,3,enum,通过CAN发送状态值

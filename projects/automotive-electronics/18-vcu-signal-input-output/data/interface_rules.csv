@@ -1,0 +1,7 @@
+interface_type,expected_direction,plain_meaning
+DI,输入,VCU读取开关量
+AI,输入,VCU读取连续电压或模拟量
+CAN_RX,输入,VCU从CAN总线接收信号
+DO,输出,VCU输出开关控制
+PWM,输出,VCU用占空比调节执行器
+CAN_TX,输出,VCU向CAN总线发送信号

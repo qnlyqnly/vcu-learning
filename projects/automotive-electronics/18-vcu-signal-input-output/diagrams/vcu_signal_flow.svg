@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="desc">
+  <desc id="desc">虚构整车信号从外部传感器和其他ECU进入VCU，再由VCU输出到执行器和其他ECU的方向示意</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#49667d"/>
+    </marker>
+    <style>
+      .box { stroke-width: 2; rx: 16; ry: 16; }
+      .label { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 22px; fill: #203040; text-anchor: middle; }
+      .small { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 18px; fill: #405466; text-anchor: middle; }
+      .arrow { stroke: #49667d; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect x="30" y="85" width="190" height="130" class="box" fill="#edf4f8" stroke="#7b9cb4"/>
+  <text x="125" y="135" class="label">外部信号源</text>
+  <text x="125" y="175" class="small">传感器 / 其他ECU</text>
+
+  <rect x="270" y="65" width="210" height="170" class="box" fill="#e5f4ea" stroke="#65a578"/>
+  <text x="375" y="115" class="label">VCU输入接口</text>
+  <text x="375" y="160" class="small">DI · AI</text>
+  <text x="375" y="195" class="small">CAN_RX</text>
+
+  <rect x="530" y="85" width="180" height="130" class="box" fill="#fff4d8" stroke="#c99a32"/>
+  <text x="620" y="135" class="label">VCU逻辑</text>
+  <text x="620" y="175" class="small">判断与计算</text>
+
+  <rect x="760" y="65" width="210" height="170" class="box" fill="#fcebe6" stroke="#cf8268"/>
+  <text x="865" y="115" class="label">VCU输出接口</text>
+  <text x="865" y="160" class="small">DO · PWM</text>
+  <text x="865" y="195" class="small">CAN_TX</text>
+
+  <rect x="1020" y="85" width="150" height="130" class="box" fill="#f0eef8" stroke="#8a7cb5"/>
+  <text x="1095" y="135" class="label">外部对象</text>
+  <text x="1095" y="175" class="small">执行器 / ECU</text>
+
+  <path d="M220 150 H265" class="arrow"/>
+  <path d="M480 150 H525" class="arrow"/>
+  <path d="M710 150 H755" class="arrow"/>
+  <path d="M970 150 H1015" class="arrow"/>
+
+  <text x="245" y="128" class="small">输入</text>
+  <text x="995" y="128" class="small">输出</text>
+</svg>
