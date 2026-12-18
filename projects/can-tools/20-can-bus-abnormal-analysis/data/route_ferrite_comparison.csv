@@ -1,0 +1,6 @@
+group_id,route_state,ferrite_installed,test_duration_s,error_frame_count,common_mode_vpp_v,valid_update_count,timeout_count,plain_meaning
+A,原走线,0,60,18,1.8,470,4,基准模拟记录
+B,调整走线,0,60,8,1.0,490,1,只改变走线
+C,原走线,1,60,12,1.2,482,2,只加磁环
+D,调整走线,1,60,3,0.7,498,0,走线与磁环同时改变
+

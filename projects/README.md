@@ -4,7 +4,7 @@
 
 后续新项目会逐个增加，不提前创建空目录。
 
-## 按期数阅读：01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 → 19
+## 按期数阅读：01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 → 19 → 20
 
 - [02 · CAN报文与DBC](02-can-dbc-basics/)
 - [03 · 信号边界与高低字节](can-dbc/signal-boundaries/)
@@ -23,6 +23,7 @@
 - [17 · 汽车 ECU 标定：在线参数与二维 Map 的区别](automotive-electronics/17-ecu-calibration-online-map/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172119907) · Excel 公式、样式与视觉检查通过；MATLAB、标定软件、ECU与实车未验证。
 - [18 · 整车信号如何进入和离开VCU：DI、AI、CAN、DO与PWM](automotive-electronics/18-vcu-signal-input-output/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172257209) · CSV静态一致性与SVG结构检查通过；MATLAB、硬件、CAN总线和实车未验证。
 - [19 · 汽车UDS诊断全流程：寻址、多帧、响应、DTC与权限](diagnostics/19-uds-offline-response-analysis/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172560161) · 独立参考计算与静态检查通过；MATLAB、MeCa、ECU、CAN总线和实车未验证。
+- [20 · 汽车CAN总线通信异常分析：阻抗、终端与电磁干扰](can-tools/20-can-bus-abnormal-analysis/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172691851) · Python独立参考计算与静态检查通过；MATLAB、仪器、台架和实车未验证。
 
 
 ## 汽车电子入门系列
@@ -39,7 +40,7 @@
 | [汽车电子入门 / ECU 接口](automotive-electronics/) | [第16期：怀挡与 ECU 接口](automotive-electronics/column-shifter-ecu-interfaces/)；[第17期：在线参数与二维 Map](automotive-electronics/17-ecu-calibration-online-map/)；[第18期：VCU输入输出信号](automotive-electronics/18-vcu-signal-input-output/) | ECU 接插件、电源与输入输出接口、CAN/LIN、CANoe、AUTOSAR 软件接口、在线单值参数与二维 Map 结构认知、VCU 输入输出方向、DI/AI/DO/PWM 与 CAN 收发分类。 |
 | [CAN 与 DBC](can-dbc/) | [第01期：Excel → DBC](01-excel-to-dbc/)；[第02期：CAN 报文与 DBC](02-can-dbc-basics/)；[第03期：信号边界与高低字节](can-dbc/signal-boundaries/) | 通信矩阵、报文与信号定义、位运算和字节解析。 |
 | [Simulink](simulink/) | [第04期：批量连接 Outport](simulink/batch-outports/)；[第05期：CAN Pack/Unpack 与信号路由](simulink/05-can-pack-unpack-routing/)；[第08期：CAN 通道批量修改](simulink/08-can-channel-batch-edit/)；[第12期：消抖与滤波](simulink/12-debounce-and-filtering/)；[第13期：RS 触发器与 ECU 信号整理](simulink/13-rs-flipflop-and-ecu-signal-organization/)；[第15期：MIL 自动化测试](simulink/15-mil-automation-from-manual-to-batch/) | 批量建模、CAN 收发与路由、通道修改、信号处理、状态保持和测试自动化。 |
-| [CAN 工具](can-tools/) | [第06期：CAN 总线与常用工具](can-tools/06-can-bus-tools-practice/) | 终端电阻、示波器、ZCANPRO 报文采集和 MeCa 变量观察。 |
+| [CAN 工具](can-tools/) | [第06期：CAN 总线与常用工具](can-tools/06-can-bus-tools-practice/)；[第20期：CAN通信异常分层排查](can-tools/20-can-bus-abnormal-analysis/) | 终端电阻、单端反射、差分/共模、示波器、ZCANPRO、MeCa、VCU有效更新超时与走线/磁环对照记录。 |
 | [AUTOSAR / DaVinci](autosar/) | [第07期：SWC 组件与端口连接](autosar/07-davinci-toolchain/)；[第09期：ARXML 导入与 Composition 模型](autosar/09-arxml-to-simulink-composition/) | SWC、Interface、PPort/RPort、数据访问、类型映射和模型生成。 |
 | [车辆动力学 / 功率扭矩计算](vehicle-dynamics/) | [第10期：动力系统公式与 MATLAB 练习](vehicle-dynamics/10-vcu-powertrain-formulas/) | 电池功率、扭矩与转速、轮端驱动力、坡度和整车加速度。 |
 | [VCU 控制策略](vehicle-control/) | [第11期：高压上电与预充](vehicle-control/11-vcu-hv-precharge/) | 高压上电、预充状态机、接触器命令与反馈、故障测试。 |
