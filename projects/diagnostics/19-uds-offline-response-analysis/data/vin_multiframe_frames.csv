@@ -1,0 +1,5 @@
+sequence,direction,frame_type,frame_hex,include_in_payload
+1,RX,FF,10 14 62 F1 90 54 45 53,1
+2,TX,FC,30 00 0A 00 00 00 00 00,0
+3,RX,CF,21 54 56 4E 41 31 32 33,1
+4,RX,CF,22 34 35 36 37 38 39 30,1

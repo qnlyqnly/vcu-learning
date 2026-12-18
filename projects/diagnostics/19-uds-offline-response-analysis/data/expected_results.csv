@@ -1,0 +1,4 @@
+item,expected_value
+expected_vin,TESTVNA1234567890
+expected_payload_length,20
+expected_positive_prefix,62 F1 90

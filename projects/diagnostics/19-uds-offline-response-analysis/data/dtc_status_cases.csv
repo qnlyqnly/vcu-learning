@@ -1,0 +1,5 @@
+status_hex,expected_confirmed,expected_test_failed,plain_meaning
+0x00,0,0,Bit3和Bit0均未置位
+0x01,0,1,TestFailed置位但ConfirmedDTC未置位
+0x08,1,0,ConfirmedDTC置位但TestFailed未置位
+0x09,1,1,ConfirmedDTC和TestFailed均置位

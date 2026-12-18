@@ -6,7 +6,7 @@
 
 ## 按期数浏览 · 总目录
 
-按 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 阅读。每期的文章、练习和验证状态集中列在下面。
+按 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 → 19 阅读。每期的文章、练习和验证状态集中列在下面。
 
 | 期数 | 主题 | CSDN 文章 | GitHub 练习 | 验证状态 |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | **16** | 汽车电子基础：从怀挡认识 ECU 硬件接口、CAN 通信与 AUTOSAR 软件接口（结合 Vector） | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/171851433?spm=1001.2014.3001.5501) | [针脚表、DBC、离线解码与 Port 映射](projects/automotive-electronics/column-shifter-ecu-interfaces/) | Python 一致性检查通过，7条虚构帧解码核对通过；CANoe / DaVinci / 实车未实测 |
 | **17** | 汽车 ECU 标定：在线参数与二维 Map 的区别 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172119907) | [虚构标定工作簿与 MATLAB 检查](projects/automotive-electronics/17-ecu-calibration-online-map/) | Excel 公式、样式与视觉检查通过；MATLAB、标定软件、ECU与实车未验证 |
 | **18** | 整车信号如何进入和离开 VCU：DI、AI、CAN、DO 与 PWM | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172257209) | [虚构信号清单、方向规则与 MATLAB 检查](projects/automotive-electronics/18-vcu-signal-input-output/) | CSV 静态一致性与 SVG 结构检查通过；MATLAB、硬件、CAN总线和实车未验证 |
+| **19** | 汽车 UDS 诊断全流程：寻址、多帧、响应、DTC 与权限 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172560161) | [虚构响应分类、VIN 多帧与 DTC 状态离线检查](projects/diagnostics/19-uds-offline-response-analysis/) | 独立参考计算与静态检查通过；MATLAB、MeCa、ECU、CAN总线和实车未验证 |
 
 
 ## 新手推荐顺序
@@ -55,6 +56,8 @@
 
 17. **第18期：按方向分清 VCU 输入输出。** 先以VCU为中心判断输入或输出，再区分DI、AI、CAN_RX、DO、PWM和CAN_TX；MATLAB、真实硬件、CAN总线与实车仍待验证。
 
+18. **第19期：离线判断 UDS 响应。** 先分清肯定响应、最终否定、0x78 等待和无响应，再完成虚构 VIN 多帧重组与 DTC 状态位核对；MATLAB 和真实诊断链路仍待验证。
+
 ## 按技术方向浏览
 
 | 技术方向 | 已发布期数与项目 | 练习内容 |
@@ -66,6 +69,7 @@
 | [AUTOSAR / DaVinci](projects/autosar/) | [第07期：SWC 组件与端口连接](projects/autosar/07-davinci-toolchain/)；[第09期：ARXML 导入与 Composition 模型](projects/autosar/09-arxml-to-simulink-composition/) | SWC、Interface、PPort/RPort、数据访问、类型映射和模型生成。 |
 | [车辆动力学 / 功率扭矩计算](projects/vehicle-dynamics/) | [第10期：动力系统公式与 MATLAB 练习](projects/vehicle-dynamics/10-vcu-powertrain-formulas/) | 电池功率、扭矩与转速、轮端驱动力、坡度和整车加速度。 |
 | [VCU 控制策略](projects/vehicle-control/) | [第11期：高压上电与预充](projects/vehicle-control/11-vcu-hv-precharge/) | 高压上电、预充状态机、接触器命令与反馈、故障测试。 |
+| [诊断 / UDS](projects/diagnostics/) | [第19期：UDS响应判断与VIN多帧](projects/diagnostics/19-uds-offline-response-analysis/) | CAN寻址、ISO-TP多帧、肯定/否定响应、ResponsePending、VIN解析和DTC状态位。 |
 
 各项目的实际验证状态见上方总目录与项目验证记录。
 
