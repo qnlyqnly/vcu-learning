@@ -1,0 +1,6 @@
+flowchart LR
+    A[MATLAB生成教学帧] --> B[USB-CAN周期发送]
+    B --> C[T-BOX按配置采集]
+    C --> D[移动网络上传]
+    D --> E[云平台字段与时间核对]
+

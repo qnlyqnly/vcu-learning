@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="desc">
+  <desc id="desc">虚构车速正常序列、反序字节结果与目标帧停发时刻的参考曲线</desc>
+  <style>
+    text { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #263746; }
+    .axis { stroke: #667783; stroke-width: 2; }
+    .grid { stroke: #dce4e9; stroke-width: 1; }
+    .step { stroke: #1976a3; stroke-width: 4; fill: none; }
+    .point { fill: #1976a3; }
+    .reverse { stroke: #d96c28; stroke-width: 4; }
+    .stop { stroke: #8a5aa5; stroke-width: 3; stroke-dasharray: 8 7; }
+    .small { font-size: 16px; }
+    .label { font-size: 18px; }
+  </style>
+  <line x1="75" y1="330" x2="900" y2="330" class="axis"/>
+  <line x1="75" y1="55" x2="75" y2="330" class="axis"/>
+  <line x1="75" y1="250" x2="900" y2="250" class="grid"/>
+  <line x1="75" y1="170" x2="900" y2="170" class="grid"/>
+  <line x1="75" y1="90" x2="900" y2="90" class="grid"/>
+  <text x="55" y="335" class="small" text-anchor="end">0</text>
+  <text x="55" y="255" class="small" text-anchor="end">24</text>
+  <text x="55" y="175" class="small" text-anchor="end">48</text>
+  <text x="55" y="95" class="small" text-anchor="end">72</text>
+  <text x="33" y="195" class="label" text-anchor="middle" transform="rotate(-90 33 195)">车速 / km/h</text>
+  <text x="480" y="395" class="label" text-anchor="middle">相对时间 / s</text>
+  <polyline points="75,330 210,330 210,210 345,210 345,270 480,270 480,90 615,90 615,330" class="step"/>
+  <circle cx="75" cy="330" r="6" class="point"/>
+  <circle cx="210" cy="210" r="6" class="point"/>
+  <circle cx="345" cy="270" r="6" class="point"/>
+  <circle cx="480" cy="90" r="6" class="point"/>
+  <circle cx="615" cy="330" r="6" class="point"/>
+  <line x1="745" y1="183" x2="765" y2="203" class="reverse"/>
+  <line x1="765" y1="183" x2="745" y2="203" class="reverse"/>
+  <text x="755" y="155" class="small" text-anchor="middle">反序 41.10</text>
+  <line x1="870" y1="65" x2="870" y2="330" class="stop"/>
+  <text x="870" y="50" class="small" text-anchor="middle">目标帧停发</text>
+  <text x="75" y="355" class="small" text-anchor="middle">0</text>
+  <text x="210" y="355" class="small" text-anchor="middle">30</text>
+  <text x="345" y="355" class="small" text-anchor="middle">60</text>
+  <text x="480" y="355" class="small" text-anchor="middle">90</text>
+  <text x="615" y="355" class="small" text-anchor="middle">120</text>
+  <text x="755" y="355" class="small" text-anchor="middle">150</text>
+  <text x="870" y="355" class="small" text-anchor="middle">180</text>
+</svg>
+

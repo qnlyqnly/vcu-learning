@@ -6,7 +6,7 @@
 
 ## 按期数浏览 · 总目录
 
-按 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 → 19 → 20 阅读。每期的文章、练习和验证状态集中列在下面。
+按 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 → 19 → 20 → 21 阅读。每期的文章、练习和验证状态集中列在下面。
 
 | 期数 | 主题 | CSDN 文章 | GitHub 练习 | 验证状态 |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | **18** | 整车信号如何进入和离开 VCU：DI、AI、CAN、DO 与 PWM | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172257209) | [虚构信号清单、方向规则与 MATLAB 检查](projects/automotive-electronics/18-vcu-signal-input-output/) | CSV 静态一致性与 SVG 结构检查通过；MATLAB、硬件、CAN总线和实车未验证 |
 | **19** | 汽车 UDS 诊断全流程：寻址、多帧、响应、DTC 与权限 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172560161) | [虚构响应分类、VIN 多帧与 DTC 状态离线检查](projects/diagnostics/19-uds-offline-response-analysis/) | 独立参考计算与静态检查通过；MATLAB、MeCa、ECU、CAN总线和实车未验证 |
 | **20** | 汽车 CAN 总线通信异常分析：阻抗、终端与电磁干扰 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172691851) | [终端、反射、差分/共模与 VCU 超时离线检查](projects/can-tools/20-can-bus-abnormal-analysis/) | Python 独立参考计算与静态检查通过；MATLAB、仪器、台架和实车未验证 |
+| **21** | 从零搭建新能源汽车 T-BOX 通信测试台架 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172945694) | [虚构车速帧、MATLAB 编解码与平台验证记录](projects/tbox/21-tbox-can-cloud-validation/) | Python 独立参考 7/7 通过且静态检查完成；MATLAB、CAN设备、T-BOX和云平台未实测 |
 
 
 ## 新手推荐顺序
@@ -61,6 +62,8 @@
 
 19. **第20期：分层排查 CAN 通信异常。** 分开计算断电并联电阻、单端反射系数、差分/共模电压和 VCU 有效更新超时，再用 A/B/C/D 表记录走线与磁环对照；MATLAB 和真实硬件仍待验证。
 
+20. **第21期：把车速帧一路核对到平台字段。** 先用 MATLAB 编解码虚构 `0x321` 小端车速，再分开验证正常序列、反序字节和目标帧停发；CAN设备、T-BOX和云平台仍待实测。
+
 ## 按技术方向浏览
 
 | 技术方向 | 已发布期数与项目 | 练习内容 |
@@ -73,6 +76,7 @@
 | [车辆动力学 / 功率扭矩计算](projects/vehicle-dynamics/) | [第10期：动力系统公式与 MATLAB 练习](projects/vehicle-dynamics/10-vcu-powertrain-formulas/) | 电池功率、扭矩与转速、轮端驱动力、坡度和整车加速度。 |
 | [VCU 控制策略](projects/vehicle-control/) | [第11期：高压上电与预充](projects/vehicle-control/11-vcu-hv-precharge/) | 高压上电、预充状态机、接触器命令与反馈、故障测试。 |
 | [诊断 / UDS](projects/diagnostics/) | [第19期：UDS响应判断与VIN多帧](projects/diagnostics/19-uds-offline-response-analysis/) | CAN寻址、ISO-TP多帧、肯定/否定响应、ResponsePending、VIN解析和DTC状态位。 |
+| [T-BOX / 车联网](projects/tbox/) | [第21期：T-BOX车速报文到云平台验证](projects/tbox/21-tbox-can-cloud-validation/) | 教学CAN帧、MATLAB小端编解码、正常/反序/停发测试、参考曲线和台架记录。 |
 
 各项目的实际验证状态见上方总目录与项目验证记录。
 

@@ -1,0 +1,8 @@
+test_date,device_alias,config_version,can_channel,case_id,send_start_time,send_end_time,entry_frame_count,independent_decoded_speed_kmh,platform_field_source,platform_first_match_time,observed_delay_s,result,notes
+待填写,教学终端A,待填写,待填写,SEQ01,待填写,待填写,待填写,0,待确认,待填写,待填写,待测试,不得填写真实终端编号或车辆标识
+待填写,教学终端A,待填写,待填写,SEQ02,待填写,待填写,待填写,36,待确认,待填写,待填写,待测试,核对字段来源与采集时间
+待填写,教学终端A,待填写,待填写,SEQ03,待填写,待填写,待填写,18,待确认,待填写,待填写,待测试,确认历史曲线出现回落
+待填写,教学终端A,待填写,待填写,SEQ04,待填写,待填写,待填写,72,待确认,待填写,待填写,待测试,核对倍率和单位
+待填写,教学终端A,待填写,待填写,SEQ05,待填写,待填写,待填写,0,待确认,待填写,待填写,待测试,持续收到有效零值帧
+待填写,教学终端A,待填写,待填写,STOP01,待填写,待填写,0,NaN,待确认,待填写,待填写,待测试,记录停发后的保持无效或停止更新行为
+

@@ -4,7 +4,7 @@
 
 后续新项目会逐个增加，不提前创建空目录。
 
-## 按期数阅读：01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 → 19 → 20
+## 按期数阅读：01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 → 19 → 20 → 21
 
 - [02 · CAN报文与DBC](02-can-dbc-basics/)
 - [03 · 信号边界与高低字节](can-dbc/signal-boundaries/)
@@ -24,6 +24,7 @@
 - [18 · 整车信号如何进入和离开VCU：DI、AI、CAN、DO与PWM](automotive-electronics/18-vcu-signal-input-output/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172257209) · CSV静态一致性与SVG结构检查通过；MATLAB、硬件、CAN总线和实车未验证。
 - [19 · 汽车UDS诊断全流程：寻址、多帧、响应、DTC与权限](diagnostics/19-uds-offline-response-analysis/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172560161) · 独立参考计算与静态检查通过；MATLAB、MeCa、ECU、CAN总线和实车未验证。
 - [20 · 汽车CAN总线通信异常分析：阻抗、终端与电磁干扰](can-tools/20-can-bus-abnormal-analysis/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172691851) · Python独立参考计算与静态检查通过；MATLAB、仪器、台架和实车未验证。
+- [21 · 从零搭建新能源汽车T-BOX通信测试台架](tbox/21-tbox-can-cloud-validation/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172945694) · Python独立参考7/7通过且静态检查完成；MATLAB、CAN设备、T-BOX和云平台未实测。
 
 
 ## 汽车电子入门系列
@@ -45,5 +46,6 @@
 | [车辆动力学 / 功率扭矩计算](vehicle-dynamics/) | [第10期：动力系统公式与 MATLAB 练习](vehicle-dynamics/10-vcu-powertrain-formulas/) | 电池功率、扭矩与转速、轮端驱动力、坡度和整车加速度。 |
 | [VCU 控制策略](vehicle-control/) | [第11期：高压上电与预充](vehicle-control/11-vcu-hv-precharge/) | 高压上电、预充状态机、接触器命令与反馈、故障测试。 |
 | [诊断 / UDS](diagnostics/) | [第19期：UDS响应判断与VIN多帧](diagnostics/19-uds-offline-response-analysis/) | CAN寻址、ISO-TP多帧、肯定/否定响应、ResponsePending、VIN解析和DTC状态位。 |
+| [T-BOX / 车联网](tbox/) | [第21期：T-BOX车速报文到云平台验证](tbox/21-tbox-can-cloud-validation/) | 教学CAN帧、MATLAB小端编解码、正常/反序/停发测试、参考曲线和台架记录。 |
 
 各项目的实际验证状态见对应项目 README 和验证记录。
