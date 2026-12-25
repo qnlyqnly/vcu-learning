@@ -6,7 +6,7 @@
 
 ## 按期数浏览 · 总目录
 
-按 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 → 19 → 20 → 21 阅读。每期的文章、练习和验证状态集中列在下面。
+按 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 15 → 16 → 17 → 18 → 19 → 20 → 21 → 22 阅读。每期的文章、练习和验证状态集中列在下面。
 
 | 期数 | 主题 | CSDN 文章 | GitHub 练习 | 验证状态 |
 | --- | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | **19** | 汽车 UDS 诊断全流程：寻址、多帧、响应、DTC 与权限 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172560161) | [虚构响应分类、VIN 多帧与 DTC 状态离线检查](projects/diagnostics/19-uds-offline-response-analysis/) | 独立参考计算与静态检查通过；MATLAB、MeCa、ECU、CAN总线和实车未验证 |
 | **20** | 汽车 CAN 总线通信异常分析：阻抗、终端与电磁干扰 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172691851) | [终端、反射、差分/共模与 VCU 超时离线检查](projects/can-tools/20-can-bus-abnormal-analysis/) | Python 独立参考计算与静态检查通过；MATLAB、仪器、台架和实车未验证 |
 | **21** | 从零搭建新能源汽车 T-BOX 通信测试台架 | [阅读文章](https://blog.csdn.net/qian123456wang/article/details/172945694) | [虚构车速帧、MATLAB 编解码与平台验证记录](projects/tbox/21-tbox-can-cloud-validation/) | Python 独立参考 7/7 通过且静态检查完成；MATLAB、CAN设备、T-BOX和云平台未实测 |
+| **22** | 升挡时的车速估算与空挡有效性判断 | [CSDN](https://blog.csdn.net/qian123456wang/article/details/173044277) | [MATLAB 升挡练习](projects/vehicle-dynamics/22-shift-speed-validity/) | 独立复算 13/13 通过，MATLAB、MIL 与实车未验证 |
 
 
 ## 新手推荐顺序
@@ -63,6 +64,7 @@
 19. **第20期：分层排查 CAN 通信异常。** 分开计算断电并联电阻、单端反射系数、差分/共模电压和 VCU 有效更新超时，再用 A/B/C/D 表记录走线与磁环对照；MATLAB 和真实硬件仍待验证。
 
 20. **第21期：把车速帧一路核对到平台字段。** 先用 MATLAB 编解码虚构 `0x321` 小端车速，再分开验证正常序列、反序字节和目标帧停发；CAN设备、T-BOX和云平台仍待实测。
+21. **第22期 · 升挡时车速还能算吗？** 用 [第22期 · 升挡时的车速估算与空挡有效性判断](projects/vehicle-dynamics/22-shift-speed-validity/) 比较调速完成和实际接合两个采样点。
 
 ## 按技术方向浏览
 
@@ -73,7 +75,7 @@
 | [Simulink](projects/simulink/) | [第04期：批量连接 Outport](projects/simulink/batch-outports/)；[第05期：CAN Pack/Unpack 与信号路由](projects/simulink/05-can-pack-unpack-routing/)；[第08期：CAN 通道批量修改](projects/simulink/08-can-channel-batch-edit/)；[第12期：消抖与滤波](projects/simulink/12-debounce-and-filtering/)；[第13期：RS 触发器与 ECU 信号整理](projects/simulink/13-rs-flipflop-and-ecu-signal-organization/)；[第15期：MIL 自动化测试](projects/simulink/15-mil-automation-from-manual-to-batch/) | 批量建模、CAN 收发与路由、通道修改、信号处理、状态保持和测试自动化。 |
 | [CAN 工具](projects/can-tools/) | [第06期：CAN 总线与常用工具](projects/can-tools/06-can-bus-tools-practice/)；[第20期：CAN通信异常分层排查](projects/can-tools/20-can-bus-abnormal-analysis/) | 终端电阻、单端反射、差分/共模、示波器、ZCANPRO、MeCa、VCU有效更新超时与走线/磁环对照记录。 |
 | [AUTOSAR / DaVinci](projects/autosar/) | [第07期：SWC 组件与端口连接](projects/autosar/07-davinci-toolchain/)；[第09期：ARXML 导入与 Composition 模型](projects/autosar/09-arxml-to-simulink-composition/) | SWC、Interface、PPort/RPort、数据访问、类型映射和模型生成。 |
-| [车辆动力学 / 功率扭矩计算](projects/vehicle-dynamics/) | [第10期：动力系统公式与 MATLAB 练习](projects/vehicle-dynamics/10-vcu-powertrain-formulas/) | 电池功率、扭矩与转速、轮端驱动力、坡度和整车加速度。 |
+| [车辆动力学 / 功率扭矩计算](projects/vehicle-dynamics/) | [第10期：动力系统公式与 MATLAB 练习](projects/vehicle-dynamics/10-vcu-powertrain-formulas/)<br>[第22期 · 升挡时的车速估算与空挡有效性判断](projects/vehicle-dynamics/22-shift-speed-validity/) | 电池功率、扭矩与转速、轮端驱动力、坡度和整车加速度。 补充空挡有效性与轮胎周长对比。 |
 | [VCU 控制策略](projects/vehicle-control/) | [第11期：高压上电与预充](projects/vehicle-control/11-vcu-hv-precharge/) | 高压上电、预充状态机、接触器命令与反馈、故障测试。 |
 | [诊断 / UDS](projects/diagnostics/) | [第19期：UDS响应判断与VIN多帧](projects/diagnostics/19-uds-offline-response-analysis/) | CAN寻址、ISO-TP多帧、肯定/否定响应、ResponsePending、VIN解析和DTC状态位。 |
 | [T-BOX / 车联网](projects/tbox/) | [第21期：T-BOX车速报文到云平台验证](projects/tbox/21-tbox-can-cloud-validation/) | 教学CAN帧、MATLAB小端编解码、正常/反序/停发测试、参考曲线和台架记录。 |
