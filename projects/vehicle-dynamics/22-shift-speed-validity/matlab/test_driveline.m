@@ -1,4 +1,5 @@
 function test_driveline
+% Rows: TC02, TC03, extra circumference, TC05, TC01
 % rpm, engaged gear, circumference (m), motor Nm, efficiency, expected outputs
 cases = [
     4000 1 3.194 300 0.95 200 38.328 5700
@@ -12,6 +13,7 @@ for k = 1:size(cases,1)
     [w,v,t,ok] = driveline(args{:});
     assert(ok && all(abs([w v t] - cases(k,6:8)) < 1e-9))
 end
+% TC04 first, followed by seven range and data checks
 bad = [3200 0 3.194 0 .95
        3200 3 3.194 0 .95
        NaN  1 3.194 0 .95
@@ -25,5 +27,8 @@ for k = 1:size(bad,1)
     [w,v,t,ok] = driveline(args{:});
     assert(~ok && all(isnan([w v t])))
 end
-disp('13 driveline checks passed')
+% TC06: same finite value as TC02, but signal quality is false.
+[w,v,t,ok] = driveline(4000,1,3.194,300,.95,false);
+assert(~ok && all(isnan([w v t])))
+disp('14 driveline checks passed')
 end

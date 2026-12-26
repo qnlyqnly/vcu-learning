@@ -25,7 +25,7 @@
 - [19 · 汽车UDS诊断全流程：寻址、多帧、响应、DTC与权限](diagnostics/19-uds-offline-response-analysis/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172560161) · 独立参考计算与静态检查通过；MATLAB、MeCa、ECU、CAN总线和实车未验证。
 - [20 · 汽车CAN总线通信异常分析：阻抗、终端与电磁干扰](can-tools/20-can-bus-abnormal-analysis/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172691851) · Python独立参考计算与静态检查通过；MATLAB、仪器、台架和实车未验证。
 - [21 · 从零搭建新能源汽车T-BOX通信测试台架](tbox/21-tbox-can-cloud-validation/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/172945694) · Python独立参考7/7通过且静态检查完成；MATLAB、CAN设备、T-BOX和云平台未实测。
-- [第22期 · 升挡时的车速估算与空挡有效性判断](vehicle-dynamics/22-shift-speed-validity/) · [CSDN](https://blog.csdn.net/qian123456wang/article/details/173044277) · 独立复算 13/13 通过，MATLAB、MIL 与实车未验证。
+- [22 · 新能源汽车升挡后，电机转速下降，车速为什么没降？一文读懂动力传动系统与 VCU 控制逻辑](vehicle-dynamics/22-shift-speed-validity/) · [CSDN文章](https://blog.csdn.net/qian123456wang/article/details/173044277) · 独立复算 14 组输入与预期值，MATLAB、MIL 和实车未验证。
 
 
 ## 汽车电子入门系列
@@ -44,7 +44,7 @@
 | [Simulink](simulink/) | [第04期：批量连接 Outport](simulink/batch-outports/)；[第05期：CAN Pack/Unpack 与信号路由](simulink/05-can-pack-unpack-routing/)；[第08期：CAN 通道批量修改](simulink/08-can-channel-batch-edit/)；[第12期：消抖与滤波](simulink/12-debounce-and-filtering/)；[第13期：RS 触发器与 ECU 信号整理](simulink/13-rs-flipflop-and-ecu-signal-organization/)；[第15期：MIL 自动化测试](simulink/15-mil-automation-from-manual-to-batch/) | 批量建模、CAN 收发与路由、通道修改、信号处理、状态保持和测试自动化。 |
 | [CAN 工具](can-tools/) | [第06期：CAN 总线与常用工具](can-tools/06-can-bus-tools-practice/)；[第20期：CAN通信异常分层排查](can-tools/20-can-bus-abnormal-analysis/) | 终端电阻、单端反射、差分/共模、示波器、ZCANPRO、MeCa、VCU有效更新超时与走线/磁环对照记录。 |
 | [AUTOSAR / DaVinci](autosar/) | [第07期：SWC 组件与端口连接](autosar/07-davinci-toolchain/)；[第09期：ARXML 导入与 Composition 模型](autosar/09-arxml-to-simulink-composition/) | SWC、Interface、PPort/RPort、数据访问、类型映射和模型生成。 |
-| [车辆动力学 / 功率扭矩计算](vehicle-dynamics/) | [第10期：动力系统公式与 MATLAB 练习](vehicle-dynamics/10-vcu-powertrain-formulas/)<br>[第22期 · 升挡时的车速估算与空挡有效性判断](vehicle-dynamics/22-shift-speed-validity/) | 电池功率、扭矩与转速、轮端驱动力、坡度和整车加速度。 补充空挡有效性与轮胎周长对比。 |
+| [车辆动力学 / 功率扭矩计算](vehicle-dynamics/) | [第10期：动力系统公式与 MATLAB 练习](vehicle-dynamics/10-vcu-powertrain-formulas/)<br>[第22期：动力传动与升挡控制](vehicle-dynamics/22-shift-speed-validity/) | 电池功率、扭矩与转速、轮端驱动力、坡度和整车加速度、轮胎周长与换挡期间的车速有效性。 |
 | [VCU 控制策略](vehicle-control/) | [第11期：高压上电与预充](vehicle-control/11-vcu-hv-precharge/) | 高压上电、预充状态机、接触器命令与反馈、故障测试。 |
 | [诊断 / UDS](diagnostics/) | [第19期：UDS响应判断与VIN多帧](diagnostics/19-uds-offline-response-analysis/) | CAN寻址、ISO-TP多帧、肯定/否定响应、ResponsePending、VIN解析和DTC状态位。 |
 | [T-BOX / 车联网](tbox/) | [第21期：T-BOX车速报文到云平台验证](tbox/21-tbox-can-cloud-validation/) | 教学CAN帧、MATLAB小端编解码、正常/反序/停发测试、参考曲线和台架记录。 |
